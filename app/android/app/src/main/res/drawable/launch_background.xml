@@ -1,0 +1,4 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/mist_sky" />
+    <item android:drawable="@drawable/mist_page" android:gravity="center" android:width="116dp" android:height="116dp"/>
+</layer-list>
